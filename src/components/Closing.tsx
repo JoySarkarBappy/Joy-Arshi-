@@ -1,7 +1,7 @@
 import { Heart } from 'lucide-react';
 import * as motion from 'motion/react-client';
 
-export default function Closing() {
+export default function Closing({ onOpenModal }: { onOpenModal?: () => void }) {
   return (
     <section className="py-section px-gutter bg-surface-bright text-center relative">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-24 bg-gradient-to-b from-primary-container to-transparent"></div>
@@ -21,7 +21,7 @@ export default function Closing() {
         <p className="text-lg text-on-surface-variant mb-12 italic">
           Thank you for making every moment feel like a masterpiece. You are my greatest gift.
         </p>
-        <button className="bg-primary text-on-primary text-xs font-bold px-10 py-5 rounded-full shadow-lg hover:shadow-xl hover:bg-surface-tint transition-all active:scale-95 uppercase tracking-[0.2em] cursor-pointer">
+        <button onClick={onOpenModal} className="bg-primary text-on-primary text-xs font-bold px-10 py-5 rounded-full shadow-lg hover:shadow-xl hover:bg-surface-tint transition-all active:scale-95 uppercase tracking-[0.2em] cursor-pointer">
           For My Always
         </button>
       </motion.div>
