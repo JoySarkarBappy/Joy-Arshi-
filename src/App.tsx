@@ -13,7 +13,7 @@ import Footer from './components/Footer';
 import QuoteModal from './components/QuoteModal';
 
 export default function App() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(true);
 
   return (
     <div className="min-h-screen font-sans">

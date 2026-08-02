@@ -47,6 +47,14 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
             <div className="flex justify-center mb-6">
               <Heart className="w-10 h-10 text-secondary fill-current floating-heart" />
             </div>
+
+            <div className="w-full aspect-[4/3] mb-6 overflow-hidden rounded-xl border-4 border-surface shadow-sm">
+              <img 
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg7Hu-k6YyVezzKuMtk77OTEVK4awi7g4aoYg7krh8bv86J7b3ltztxPNsTULo0BtCUvGyOGEYzORqJNUQ75D-x8B9hf3BxXfmLRa5kRrZ3WOaEKCvvu_1ZMBKhaC5H66qT2482H4A78ey3jVeuUQ3sw2rVZQIz_Lf5CETjoO3iJJ6DGdcBcmcGCN8e3KEqxxVnokW7QGlxUHf1RaLTC1ywz3Ro8-T_HmIUmaF3X3_Z_DbE1slRv7PJodytScFBtgMlSw" 
+                alt="Us" 
+                className="w-full h-full object-cover" 
+              />
+            </div>
             
             <h3 className="font-playfair text-2xl md:text-3xl font-semibold text-on-surface mb-4">
               For My Dearest Arshi
