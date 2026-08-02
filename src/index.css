@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@theme {
+  --color-surface: #fbf9f5;
+  --color-surface-bright: #fbf9f5;
+  --color-surface-container: #efeeea;
+  --color-surface-container-low: #f5f3ef;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-highest: #e4e2de;
+  --color-on-surface: #1b1c1a;
+  --color-on-surface-variant: #4d4635;
+  --color-outline-variant: #d0c5af;
+  --color-primary: #735c00;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #d4af37;
+  --color-primary-fixed-dim: #e9c349;
+  --color-primary-fixed: #ffe088;
+  --color-secondary: #b70b67;
+  --color-secondary-fixed-dim: #ffb0ca;
+  --color-secondary-fixed: #ffd9e3;
+  --color-tertiary: #70585b;
+  
+  --font-playfair: "Playfair Display", serif;
+  --font-dmsans: "DM Sans", sans-serif;
+  
+  --spacing-section: 80px;
+  --spacing-gutter: 24px;
+}
+
+body {
+  font-family: var(--font-dmsans);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+.font-playfair {
+  font-family: var(--font-playfair);
+}
+
+.ambient-shadow {
+    box-shadow: 0 10px 40px -10px rgba(183, 11, 103, 0.1);
+}
+
+.floating-heart {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.masonry-grid {
+    column-count: 1;
+    column-gap: 24px;
+}
+@media (min-width: 768px) {
+    .masonry-grid {
+        column-count: 2;
+    }
+}
+@media (min-width: 1024px) {
+    .masonry-grid {
+        column-count: 3;
+    }
+}
+.masonry-item {
+    break-inside: avoid;
+    margin-bottom: 24px;
+}
