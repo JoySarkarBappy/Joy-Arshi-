@@ -48,6 +48,14 @@ const memories = [
     desc: "Sun-kissed and smiling.",
     img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBfjog44YTAwznUPTFPQTasccN9Ou7DQvy96dkJZKZjXbjkjOI9tYGITT8CdKxy6V4Iww8KH6AQj2xmXVOgme-IT4WcTUPC6jlgtOZ7hoq1kyos3eriJj8LxwgsuUmZQFo2DzI-VU3RiwZuPROtvMg0IulXtPmM4CZdBCnL7UNiplyVTDBVsN2AwvSA6j4prMD7qd1wEtkjAz4hhBw2U_u9vC6UsG65rSWFNVjIpyZrpsQY-XYKeXcv9QgFLE1wwic92wk",
     aspect: "aspect-square"
+  },
+  {
+    id: 7,
+    tag: "A Quiet Moment",
+    title: "Under Grey Skies",
+    desc: "Some skylines stay with you, wires and all.",
+    img: "/images/minaret-pro-edit.jpg",
+    aspect: "aspect-[3/4]"
   }
 ];
 
